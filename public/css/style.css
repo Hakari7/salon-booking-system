@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+:root{
+    --primary-color: #FF5C77;
+    --secondary-color: #FFF5EE;
+    --other-color: #F33A6A;
+}
+
+/* Master Navbar */
+ #Homenavbar a{
+    color: #FFF5EE;
+}
+
+.stepContent.active{
+    display: block;
+}
+
+.stepContent{
+    display: none;
+}
+
+.sidebar-item.active,
+.sidebar-item.active .sidebar-link {
+    background-color: var(--other-color);
+}
